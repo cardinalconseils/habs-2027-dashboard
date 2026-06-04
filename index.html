@@ -624,7 +624,7 @@
             },
             '8484984': {
                 shoots: 'Left', age: 21, salary: 950000, status: 'ELC Roster',
-stats2026: { g: '15', a: '28', pts: '43', pm: '+4' },
+                stats2026: { g: '15', a: '28', pts: '43', pm: '+4' },
                 stats2027: { g: '33', a: '52', pts: '85', pm: '+16' },
                 analysis: 'Dynamic Russian rookie prodigy. Demidov\'s ankle-breaking edge-work generates instant penalty-kill cycles and high-danger rushes for Trocheck.'
             },
@@ -680,8 +680,7 @@ stats2026: { g: '15', a: '28', pts: '43', pm: '+4' },
                 shoots: 'Left', age: 23, salary: 950000, status: 'ELC Roster',
                 stats2026: { g: '10', a: '45', pts: '55', pm: '-5' },
                 stats2027: { g: '15', a: '58', pts: '73', pm: '+14' },
-                analysis: 'Our premier offensive creative wizard on Pair 2.
-Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the fort.'
+                analysis: 'Our premier offensive creative wizard on Pair 2. Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the fort.'
             },
             '8480727': {
                 shoots: 'Right', age: 30, salary: 2750000, status: 'Acquired Trade',
@@ -711,7 +710,7 @@ Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the f
                 shoots: 'Left', age: 25, salary: 850000, status: 'Active Goalie',
                 stats2026: { g: '18-12-5', a: '0', pts: '2.52 GAA', pm: '.909 SV%' },
                 stats2027: { g: '22-11-4', a: '0', pts: '2.31 GAA', pm: '.918 SV%' },
-                analysis: 'Massive physical athletic frame (6\'4"). Dobeš challenges shooters aggressively and controls crease traffic efficiently.'
+                analysis: 'Massive physical athletic frame (6\'4"). Dobe\u0161 challenges shooters aggressively and controls crease traffic efficiently.'
             },
             '8484263': {
                 shoots: 'Left', age: 25, salary: 1300000, status: 'Active Reserve',
@@ -731,21 +730,18 @@ Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the f
                 stats2027: { g: '12', a: '18', pts: '30', pm: '+4' },
                 analysis: 'Highly versatile defensive spot starter. Capable of supporting lines 1 through 4 with energetic physical play.'
             },
-            // Gallagher Cap Anchor if toggle is disabled
             '8475178': {
                 shoots: 'Right', age: 35, salary: 6500000, status: 'Active (Gallagher)',
                 stats2026: { g: '11', a: '15', pts: '26', pm: '-5' },
                 stats2027: { g: '10', a: '12', pts: '22', pm: '0' },
                 analysis: 'Brendan Gallagher\'s remaining veteran cap. If not cleared via strategic off-season trading, his $6,500,000 cap hit limits depth maneuverability.'
             },
-            // Goaltending Alternative if rookie toggle is disabled
-'vet_tandem': {
+            'vet_tandem': {
                 shoots: 'Left', age: 29, salary: 8000000, status: 'Alternative Cap',
                 stats2026: { g: '30-22-6', a: '0', pts: '2.72 GAA', pm: '.908 SV%' },
                 stats2027: { g: '28-20-5', a: '0', pts: '2.65 GAA', pm: '.911 SV%' },
                 analysis: 'Represents a standard veteran starter tandem package (e.g. Samuel Montembeault $4.15M + Cayden Primeau $0.89M, or similar veteran additions).'
             },
-            // Laval Pipeline Rookie Newcomers
             '8484166': {
                 shoots: 'Right', age: 22, salary: 925000, status: 'ELC Prospect',
                 stats2026: { g: '5', a: '19', pts: '24', pm: '+18' },
@@ -795,7 +791,7 @@ Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the f
                 analysis: 'Sears through defenses with a physically punishing North-South style. Ideal modern power winger for net-front battles and heavy defensive forechecks.'
             }
         };
-// Roster data mapped cleanly using official, verified NHL.com player IDs
+
         const roster = {
             forwards: [
                 { line: 1, players: [
@@ -804,7 +800,7 @@ Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the f
                     { name: 'Cole Caufield', pos: 'RW', num: '13', id: '8481540', stats: '54G / 42A', role: 'World-Class Rapid Trigger' }
                 ]},
                 { line: 2, players: [
-                    { name: 'Juraj Slafkovský', pos: 'LW', num: '20', id: '8483515', stats: '32G / 44A', role: 'Power Forward Frame' },
+                    { name: 'Juraj Slafkovsk\u00fd', pos: 'LW', num: '20', id: '8483515', stats: '32G / 44A', role: 'Power Forward Frame' },
                     { name: 'Vincent Trocheck', pos: 'C', num: '16', id: '8476389', stats: '24G / 44A', role: 'Gritty Engine (58% FO)' },
                     { name: 'Ivan Demidov', pos: 'RW', num: '93', id: '8484984', stats: '33G / 52A', role: 'Deceptive Chaos Maker' }
                 ]},
@@ -835,7 +831,7 @@ Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the f
             ],
             goalies: [
                 { name: 'Jacob Fowler', num: '32', id: '8484170', stats: '2.43 GAA / .915 SV%', role: 'Cold-Blooded Structural Calm' },
-                { name: 'Jakub Dobeš', num: '75', id: '8482487', stats: '2.31 GAA / .918 SV%', role: 'Massive Frame Aggressive Challenger' }
+                { name: 'Jakub Dobe\u0161', num: '75', id: '8482487', stats: '2.31 GAA / .918 SV%', role: 'Massive Frame Aggressive Challenger' }
             ],
             reserves: [
                 { name: 'Arber Xhekaj', pos: 'LD/W', num: '72', id: '8484263', stats: '8G / 14A', role: 'Wildcard F/D Reserve' },
@@ -845,561 +841,354 @@ Fully unleashed to trigger dynamic counter-attacks with Whitecloud holding the f
             laval: [
                 { name: 'David Reinbacher', pos: 'RD', num: '64', id: '8484166', stats: '8G / 25A', role: 'Top-Pair Shutdown Blue-liner' },
                 { name: 'Luke Mittelstadt', pos: 'LD', num: '3', id: '8484900', stats: '4G / 16A', role: 'Smooth-Skating Puck Mover' },
-{ name: 'Josh Nadeau', pos: 'RW', num: '83', id: '8484901', stats: '14G / 22A', role: 'Deceptive High-IQ Playmaker' },
+                { name: 'Josh Nadeau', pos: 'RW', num: '83', id: '8484901', stats: '14G / 22A', role: 'Deceptive High-IQ Playmaker' },
                 { name: 'Dillan Bentley', pos: 'C/LW', num: '91', id: '8484902', stats: '12G / 18A', role: '6\'4" Two-Way Power Pivot' },
                 { name: 'Tyler Thorpe', pos: 'RW', num: '6', id: '8484852', stats: '12G / 18A', role: '6\'5" Imposing Power Winger' },
                 { name: 'Aiden Dubinsky', pos: 'D', num: '7', id: '8484903', stats: '4G / 11A', role: 'Disciplined Stay-At-Home Defender' },
-                { name: 'Filip Mešár', pos: 'RW', num: '48', id: '8483482', stats: '15G / 28A', role: 'Highly Agile Playmaker' },
+                { name: 'Filip Me\u0161\u00e1r', pos: 'RW', num: '48', id: '8483482', stats: '15G / 28A', role: 'Highly Agile Playmaker' },
                 { name: 'Luke Tuch', pos: 'LW', num: '17', id: '8484242', stats: '15G / 15A', role: 'Physical North-South Winger' }
             ]
         };
 
-        // Tab Switching Engine
         function switchTab(tabId) {
             document.querySelectorAll('section').forEach(sec => sec.classList.add('hidden'));
             document.getElementById(tabId).classList.remove('hidden');
-
             document.querySelectorAll('.tab-btn').forEach(btn => {
                 btn.className = "tab-btn px-5 py-2.5 rounded-lg font-medium text-sm transition-all whitespace-nowrap bg-habs-darkCard text-slate-400 hover:text-white border border-habs-border";
             });
             document.getElementById(tabId + '-btn').className = "tab-btn px-5 py-2.5 rounded-lg font-medium text-sm transition-all whitespace-nowrap bg-habs-red text-white";
         }
 
-        // Custom Dynamic SVG Jersey Fallback Generator (using exact official team colors)
         function getJerseyFallback(name, number) {
             const initials = name.split(' ').map(n => n[0]).join('');
-            const svg = `
-                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
-                    <rect width="100" height="100" fill="%23A6192E" />
-                    <rect y="40" width="100" height="20" fill="%23001E62" />
-                    <rect y="43" width="100" height="14" fill="%23FFFFFF" />
-                    <text x="50" y="32" fill="white" font-size="14" font-family="sans-serif" font-weight="900" text-anchor="middle">${initials}</text>
-                    <text x="50" y="78" fill="white" font-size="32" font-family="'Space Grotesk', sans-serif" font-weight="bold" text-anchor="middle">#${number}</text>
-                </svg>
-            `;
-            return `data:image/svg+xml;utf8,${encodeURIComponent(svg)}`;
+            const svg = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100"><rect width="100" height="100" fill="%23A6192E"/><rect y="40" width="100" height="20" fill="%23001E62"/><rect y="43" width="100" height="14" fill="%23FFFFFF"/><text x="50" y="32" fill="white" font-size="14" font-family="sans-serif" font-weight="900" text-anchor="middle">${initials}</text><text x="50" y="78" fill="white" font-size="32" font-family="'Space Grotesk', sans-serif" font-weight="bold" text-anchor="middle">#${number}</text></svg>`;
+            return 'data:image/svg+xml;utf8,' + encodeURIComponent(svg);
         }
 
-        // Locate any active player's metadata
         function findRosterPlayer(playerId) {
-            for (const line of roster.forwards) {
-                for (const p of line.players) {
-                    if (p.id === playerId) return p;
-                }
-            }
-            for (const pair of roster.defense) {
-                for (const p of pair.players) {
-                    if (p.id === playerId) return p;
-                }
-            }
-            for (const g of roster.goalies) {
-                if (g.id === playerId) return g;
-            }
-            for (const r of roster.reserves) {
-                if (r.id === playerId) return r;
-            }
-            for (const l of roster.laval) {
-                if (l.id === playerId) return l;
-            }
+            for (const line of roster.forwards) for (const p of line.players) if (p.id === playerId) return p;
+            for (const pair of roster.defense) for (const p of pair.players) if (p.id === playerId) return p;
+            for (const g of roster.goalies) if (g.id === playerId) return g;
+            for (const r of roster.reserves) if (r.id === playerId) return r;
+            for (const l of roster.laval) if (l.id === playerId) return l;
             return null;
         }
 
-        // Seamless, error-proof sequential image resolution called natively from JS
         function handlePlayerImageError(img, playerId) {
             let step = parseInt(img.getAttribute('data-step') || '1');
             step++;
             img.setAttribute('data-step', step);
-
             const pInfo = findRosterPlayer(playerId);
             const name = pInfo ? pInfo.name : "Canadien";
             const num = pInfo ? pInfo.num : "27";
-
             if (step === 2) {
-                // Fallback step 2: Alternate NHL media server domain
-                img.src = `https://img.nhl.com/mugs/nhl/latest/${playerId}.png`;
+                img.src = 'https://img.nhl.com/mugs/nhl/latest/' + playerId + '.png';
             } else {
-                // Fallback step 3: Return dynamic premium SVG vector Jersey representation
-                img.
-src = getJerseyFallback(name, num);
-                img.onerror = null; // Prevent loops
+                img.src = getJerseyFallback(name, num);
+                img.onerror = null;
             }
         }
 
-        // Generate initial image element using verified Player IDs directly from ESPN or NHL API CDNs
-        function getPlayerImageHTML(playerId, classes = "w-full h-full object-contain") {
+        function getPlayerImageHTML(playerId, classes) {
+            classes = classes || "w-full h-full object-contain";
             const pInfo = findRosterPlayer(playerId);
             const name = pInfo ? pInfo.name : "Player Headshot";
-            
-            // Explicitly map Josh Anderson (MTL) to his correct ESPN Headshot ID to prevent player database confusion
             if (pInfo && pInfo.name === "Josh Anderson") {
-                return `<img src="https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/3114735.png" alt="${name}" class="${classes}" onerror="this.src='${getJerseyFallback(pInfo.name, pInfo.num)}'">`;
+                return '<img src="https://a.espncdn.com/combiner/i?img=/i/headshots/nhl/players/full/3114735.png" alt="' + name + '" class="' + classes + '" onerror="this.src=\'' + getJerseyFallback(pInfo.name, pInfo.num) + '\'">';
             }
-
-            // Start directly on the official NHL Modern Mugshot CDN using verified Player IDs
-            const nhlModernUrl = `https://assets.nhle.com/mugs/nhl/latest/${playerId}.png`;
-            return `<img src="${nhlModernUrl}" alt="${name}" class="${classes}" data-step="1" onerror="handlePlayerImageError(this, '${playerId}')">`;
+            const nhlModernUrl = 'https://assets.nhle.com/mugs/nhl/latest/' + playerId + '.png';
+            return '<img src="' + nhlModernUrl + '" alt="' + name + '" class="' + classes + '" data-step="1" onerror="handlePlayerImageError(this, \'' + playerId + '\')">';
         }
 
-        // Player Comparison Modal Activator
         function openPlayerModal(playerId) {
             const p = playerDetails[playerId];
             if (!p) return;
-
             const pInfo = findRosterPlayer(playerId);
             const pName = pInfo ? pInfo.name : "";
             const pNum = pInfo ? pInfo.num : "";
             const pPos = pInfo ? pInfo.pos : (roster.goalies.some(g => g.id === playerId) ? "G" : "F");
-
-            // Populate Modal Content
             document.getElementById('modal-player-name').innerText = pName;
             document.getElementById('modal-player-pos').innerText = pPos;
             document.getElementById('modal-player-shoots').innerText = p.shoots;
             document.getElementById('modal-player-age').innerText = p.age;
-            document.getElementById('modal-player-salary').innerText = typeof p.salary === 'number' ? `$${p.salary.toLocaleString()}` : p.salary;
+            document.getElementById('modal-player-salary').innerText = typeof p.salary === 'number' ? '$' + p.salary.toLocaleString() : p.salary;
             document.getElementById('modal-player-status').innerText = p.status;
             document.getElementById('modal-player-analysis').innerText = p.analysis;
-
-            // Stats Comparison Blocks (Adapting display labels for Goaltenders vs Skaters)
             const isGoalie = (pPos === "G");
             document.querySelectorAll('[id$="-g"]').forEach(el => el.previousElementSibling.innerText = isGoalie ? "Record:" : "Goals:");
             document.querySelectorAll('[id$="-a"]').forEach(el => el.previousElementSibling.innerText = isGoalie ? "Assists:" : "Assists:");
             document.querySelectorAll('[id$="-pts"]').forEach(el => el.previousElementSibling.innerText = isGoalie ? "GAA:" : "Points:");
             document.querySelectorAll('[id$="-pm"]').forEach(el => el.previousElementSibling.innerText = isGoalie ? "SV%:" : "Plus/Minus:");
-
-            // Fill Stats
             document.getElementById('m-26-g').innerText = p.stats2026.g;
             document.getElementById('m-26-a').innerText = p.stats2026.a;
             document.getElementById('m-26-pts').innerText = p.stats2026.pts;
             document.getElementById('m-26-pm').innerText = p.stats2026.pm;
-            
-            // Set Color styling for Plus/Minus actual
             const pm26 = p.stats2026.pm;
             document.getElementById('m-26-pm').className = "font-bold text-right " + (isGoalie ? "text-slate-200" : (pm26.startsWith('+') ? "text-emerald-400" : "text-rose-400"));
-
             document.getElementById('m-27-g').innerText = p.stats2027.g;
             document.getElementById('m-27-a').innerText = p.stats2027.a;
             document.getElementById('m-27-pts').innerText = p.stats2027.pts;
             document.getElementById('m-27-pm').innerText = p.stats2027.pm;
-            
-            // Set Color styling for Plus/Minus projected
             const pm27 = p.stats2027.pm;
-            document.getElementById('m-27-pm').
-className = "font-bold text-right " + (isGoalie ? "text-slate-200" : (pm27.startsWith('+') ? "text-emerald-400" : "text-rose-400"));
-
-            // Image Handler loaded cleanly using our secure generator function
+            document.getElementById('m-27-pm').className = "font-bold text-right " + (isGoalie ? "text-slate-200" : (pm27.startsWith('+') ? "text-emerald-400" : "text-rose-400"));
             const container = document.getElementById('modal-image-container');
-            container.innerHTML = `
-                ${getPlayerImageHTML(playerId)}
-                <span class="absolute bottom-1 right-1 bg-habs-blue text-[10px] text-white font-mono px-1 rounded border border-habs-border">#${pNum}</span>
-            `;
-
-            // Display Modal
+            container.innerHTML = getPlayerImageHTML(playerId) + '<span class="absolute bottom-1 right-1 bg-habs-blue text-[10px] text-white font-mono px-1 rounded border border-habs-border">#' + pNum + '</span>';
             const modal = document.getElementById('player-modal');
             modal.classList.remove('hidden');
             modal.classList.add('flex');
-            document.body.style.overflow = "hidden"; // Prevent background scroll
+            document.body.style.overflow = "hidden";
         }
 
         function closePlayerModal() {
             const modal = document.getElementById('player-modal');
             modal.classList.add('hidden');
             modal.classList.remove('flex');
-            document.body.style.overflow = ""; // Re-enable scroll
+            document.body.style.overflow = "";
         }
 
-        // Close on overlay tap helper
         window.onclick = function(event) {
             const modal = document.getElementById('player-modal');
-            if (event.target === modal) {
-                closePlayerModal();
-            }
+            if (event.target === modal) closePlayerModal();
         };
-
-        // Dynamic Card Builder
-        function renderRoster() {
-            // Forwards
-            const forwardsContainer = document.getElementById('forward-lines-container');
-            forwardsContainer.innerHTML = '';
-            roster.forwards.forEach(line => {
-                const lineDiv = document.createElement('div');
-                lineDiv.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-4 sm:p-6 space-y-4 shadow-md';
-                
-                let playerSlots = '';
-                line.players.forEach(p => {
-                    // Highlight Gallagher if toggle disabled
-                    let nameDisplay = p.name;
-                    let idRef = p.id;
-                    if (p.name === "Drew O'Connor" && !activeGallagherClear) {
-                        nameDisplay = "Brendan Gallagher";
-                        idRef = '8475178'; // Gallagher's ID
-                    }
-
-                    playerSlots += `
-                        <div onclick="openPlayerModal('${idRef}')" class="bg-habs-dark border border-habs-border hover:border-habs-red rounded-xl p-3 flex items-center justify-between gap-4 transition-all duration-300 transform hover:-translate-y-0.5 shadow-md cursor-pointer group">
-                            <div class="flex items-center gap-3">
-                                <div class="w-14 h-14 rounded-lg bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">
-                                    ${getPlayerImageHTML(idRef)}
-                                    <span class="absolute bottom-1 right-1 bg-habs-blue text-[9px] text-white font-mono px-1 rounded border border-habs-border">#${p.num}</span>
-                                </div>
-                                <div class="space-y-0.5">
-                                    <div class="font-bold text-white text-sm sm:text-base leading-tight flex items-center gap-2 group-hover:text-habs-red transition-colors">
-                                        ${nameDisplay}
-                                        <span class="text-[10px] bg-habs-border text-slate-300 px-1.5 py-0.2 rounded font-mono group-hover:bg-habs-red group-hover:text-white transition">+</span>
-                                    </div>
-                                    <div class="text-[10px] text-slate-400 font-medium">${p.pos} • ${p.role}</div>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="text-xs font-semibold text-emerald-400 font-mono">${p.stats}</div>
-<div class="text-[9px] text-slate-500 uppercase tracking-widest font-mono">Projected</div>
-                            </div>
-                        </div>
-                    `;
-                });
-
-                lineDiv.innerHTML = `
-                    <div class="flex justify-between items-center border-b border-habs-border pb-2">
-                        <span class="text-xs font-mono text-slate-400 uppercase tracking-widest font-bold">Line ${line.line}</span>
-                        <span class="text-[10px] text-habs-red font-bold uppercase tracking-wider">Dynamic Threat</span>
-                    </div>
-                    <div class="space-y-3">
-                        ${playerSlots}
-                    </div>
-                `;
-                forwardsContainer.appendChild(lineDiv);
-            });
-
-            // Defense
-            const defenseContainer = document.getElementById('defense-pairs-container');
-            defenseContainer.innerHTML = '';
-            roster.defense.forEach(p => {
-                const pairDiv = document.createElement('div');
-                pairDiv.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-4 sm:p-5 space-y-4 flex flex-col justify-between shadow-md';
-                
-                let players = '';
-                p.players.forEach(pDef => {
-                    players += `
-                        <div onclick="openPlayerModal('${pDef.id}')" class="bg-habs-dark border border-habs-border hover:border-habs-accent rounded-xl p-3 flex items-center justify-between gap-3 transition-all cursor-pointer group">
-                            <div class="flex items-center gap-3">
-                                <div class="w-12 h-12 rounded-lg bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">
-                                    ${getPlayerImageHTML(pDef.id)}
-                                    <span class="absolute bottom-0.5 right-0.5 bg-habs-blue text-[8px] text-white font-mono px-0.5 rounded border border-habs-border">#${pDef.num}</span>
-                                </div>
-                                <div class="space-y-0.5">
-                                    <div class="font-bold text-white text-xs sm:text-sm flex items-center gap-1.5 group-hover:text-habs-accent transition-colors">
-                                        ${pDef.name}
-                                        <span class="text-[9px] bg-habs-border text-slate-300 px-1 py-0.2 rounded font-mono group-hover:bg-habs-accent group-hover:text-white transition">+</span>
-                                    </div>
-                                    <div class="text-[9px] text-slate-400">${pDef.pos} • ${pDef.role}</div>
-                                </div>
-                            </div>
-                            <div class="text-right">
-                                <div class="text-[10px] font-semibold text-emerald-400 font-mono">${pDef.stats}</div>
-                            </div>
-                        </div>
-                    `;
-                });
-
-                pairDiv.innerHTML = `
-                    <span class="text-[10px] font-mono text-slate-400 uppercase tracking-widest font-bold">Pairing ${p.pair}</span>
-                    <div class="space-y-2">
-                        ${players}
-                    </div>
-                `;
-                defenseContainer.appendChild(pairDiv);
-            });
-
-            // Goaltending
-            const goaliesContainer = document.getElementById('goalies-container');
-            goaliesContainer.innerHTML = '';
-            roster.goalies.forEach(g => {
-                const gDiv = document.createElement('div');
-                gDiv.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-4 sm:p-6 flex items-center justify-between gap-4 hover:border-emerald-500/40 transition-all cursor-pointer group shadow-md';
-                
-                let idRef = g.id;
-                let nameDisplay = g.name;
-let statsDisplay = g.stats;
-                if (!activeRookieTandem) {
-                    nameDisplay = "Vet Starter Tandem";
-                    idRef = "vet_tandem";
-                    statsDisplay = "2.65 GAA / .911 SV%";
-                }
-
-                gDiv.onclick = function() { openPlayerModal(idRef); };
-                gDiv.innerHTML = `
-                    <div class="flex items-center gap-4">
-                        <div class="w-16 h-16 rounded-xl bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">
-                            ${getPlayerImageHTML(idRef)}
-                            <span class="absolute bottom-1 right-1 bg-habs-blue text-[9px] text-white font-mono px-1 rounded border border-habs-border">#${g.num}</span>
-                        </div>
-                        <div>
-                            <h4 class="font-display font-extrabold text-white text-base sm:text-lg flex items-center gap-2 group-hover:text-emerald-400 transition-colors">
-                                ${nameDisplay}
-                                <span class="text-xs bg-habs-border text-slate-300 px-1.5 py-0.2 rounded font-mono group-hover:bg-emerald-400 group-hover:text-habs-dark transition">+</span>
-                            </h4>
-                            <p class="text-xs text-slate-400">${g.role}</p>
-                        </div>
-                    </div>
-                    <div class="text-right">
-                        <span class="text-xs font-bold text-emerald-400 font-mono block">${statsDisplay}</span>
-                        <span class="text-[9px] text-slate-500 uppercase tracking-widest block font-mono">Equal Split Tandem</span>
-                    </div>
-                `;
-                goaliesContainer.appendChild(gDiv);
-            });
-
-            // Reserves with interactive triggers
-            const reservesContainer = document.getElementById('reserves-container');
-            reservesContainer.innerHTML = '';
-            roster.reserves.forEach(r => {
-                const rDiv = document.createElement('div');
-                rDiv.onclick = function() { openPlayerModal(r.id); };
-                rDiv.className = 'bg-habs-dark hover:border-habs-red rounded-lg border border-habs-border p-4 flex items-center justify-between gap-3 cursor-pointer group transition-all duration-300 transform hover:-translate-y-0.5 shadow-md';
-                rDiv.innerHTML = `
-                    <div class="flex items-center gap-3">
-                        <div class="w-12 h-12 rounded-lg bg-habs-dark border border-habs-border overflow-hidden relative shrink-0 flex items-center justify-center">
-                            ${getPlayerImageHTML(r.id)}
-                            <span class="absolute bottom-0.5 right-0.5 bg-habs-blue text-[8px] text-white font-mono px-0.5 rounded border border-habs-border">#${r.num}</span>
-                        </div>
-                        <div>
-                            <div class="font-bold text-white text-sm flex items-center gap-1.5 group-hover:text-habs-red transition-colors">
-                                ${r.name}
-                                <span class="text-[9px] bg-habs-border text-slate-300 px-1 py-0.2 rounded font-mono group-hover:bg-habs-red group-hover:text-white transition">+</span>
-                            </div>
-                            <div class="text-[10px] text-slate-400">${r.pos} • ${r.role}</div>
-                        </div>
-                    </div>
-                    <div class="text-right">
-                        <div class="text-[10px] font-semibold text-emerald-400 font-mono">${r.stats}</div>
-                    </div>
-                `;
-                reservesContainer.appendChild(rDiv);
-            });
-        }
 
         // Live Cap Space toggle simulation engine
         let activeGallagherClear = true;
         let activeRookieTandem = true;
 
-        // Core dynamic summation calculation
         function toggleCapOption(option, element) {
             if (option === 'gallagher') {
                 activeGallagherClear = element.checked;
             } else if (option === 'tandem') {
                 activeRookieTandem = element.checked;
             }
-            updateCapDisplay();
-            renderRoster(); // Rebuild UI
+            renderRoster();
+            recalculateCap();
         }
 
-        function updateCapDisplay() {
-            const salaryCap = 92500000; // 2026-27 projected cap
-            let totalSpent = 0;
-            
-            // Sum all active salaries
-            Object.values(playerDetails).forEach(p => {
-                if (p.status === 'Alternative Cap' && !activeRookieTandem) {
-                    totalSpent += (typeof p.salary === 'number' ? p.salary : 0);
-                } else if (p.id === 'vet_tandem' && activeRookieTandem) {
-                    return; // Skip vet tandem if using rookies
-                } else if (p.id !== '8475178' || !activeGallagherClear) {
-                    if (p.status !== 'Alternative Cap' && p.id !== 'vet_tandem') {
-                        totalSpent += (typeof p.salary === 'number' ? p.salary : 0);
-                    }
-                }
-            });
-            
-            // Manual adjustment for clarity with the toggle states
-            let baseForwards = 0;
-            let baseDefense = 0;
-            let baseGoalies = 0;
-            let baseReserves = 0;
-            
-            // Calculate forwards (12 active)
-            const fwdIds = ['8478975','8480018','8481540','8483515','8476389','8484984',
-                           '8482055','8481618','8482737','8476953','8476479','8484403'];
-            fwdIds.forEach(id => {
-                if (id === '8482055' && !activeGallagherClear) {
-                    baseForwards += playerDetails['8475178'].salary;
-                } else {
-                    baseForwards += playerDetails[id].salary;
-                }
-            });
-            
-            // Defense (6 active)
-            const defIds = ['8476875','8478465','8483457','8480727','8482087','8480865'];
-            defIds.forEach(id => { baseDefense += playerDetails[id].salary; });
-            
-            // Goalies
+        function recalculateCap() {
+            const totalCapLimit = 92500000;
+            let forwardsTotal = 51018000;
+            if (activeGallagherClear) {
+                forwardsTotal += 2500000;
+            } else {
+                forwardsTotal += 6500000;
+            }
+            const defenseTotal = 24375000;
+            let goalieTotal = 0;
             if (activeRookieTandem) {
-                baseGoalies = playerDetails['8484170'].salary + playerDetails['8482487'].salary;
+                goalieTotal = 1775000;
             } else {
-                baseGoalies = playerDetails['vet_tandem'].salary;
+                goalieTotal = 8000000;
             }
-            
-            // Reserves (3)
-            const resIds = ['8484263','8482531','8400075'];
-            resIds.forEach(id => { baseReserves += playerDetails[id].salary; });
-            
-            totalSpent = baseForwards + baseDefense + baseGoalies + baseReserves;
-            const capSpace = salaryCap - totalSpent;
-            
-            document.getElementById('cap-space').innerText = '$' + capSpace.toLocaleString();
-            document.getElementById('cap-spent').innerText = '$' + totalSpent.toLocaleString();
-            document.getElementById('audit-forwards').innerText = '$' + (baseForwards/1000000).toFixed(1) + 'M';
-            document.getElementById('audit-defense').innerText = '$' + (baseDefense/1000000).toFixed(1) + 'M';
-            document.getElementById('audit-goalies').innerText = '$' + (baseGoalies/1000000).toFixed(1) + 'M';
-            document.getElementById('audit-reserves').innerText = '$' + (baseReserves/1000000).toFixed(1) + 'M';
-            
-            const statusEl = document.getElementById('ledger-status');
-            if (capSpace >= 0) {
-                statusEl.className = 'px-3 py-1 rounded text-xs font-mono font-bold uppercase tracking-wider bg-emerald-500/15 text-emerald-400 border border-emerald-500/25';
-                statusEl.innerText = '✓ CAP COMPLIANT';
+            const reservesTotal = 3650000;
+            const currentSpent = forwardsTotal + defenseTotal + goalieTotal + reservesTotal;
+            const remainingSpace = totalCapLimit - currentSpent;
+            document.getElementById('cap-space').innerText = '$' + remainingSpace.toLocaleString();
+            document.getElementById('cap-spent').innerText = '$' + currentSpent.toLocaleString();
+            document.getElementById('audit-forwards').innerText = '$' + forwardsTotal.toLocaleString();
+            document.getElementById('audit-defense').innerText = '$' + defenseTotal.toLocaleString();
+            document.getElementById('audit-goalies').innerText = '$' + goalieTotal.toLocaleString();
+            document.getElementById('audit-reserves').innerText = '$' + reservesTotal.toLocaleString();
+            const ledgerStatus = document.getElementById('ledger-status');
+            if (remainingSpace < 0) {
+                ledgerStatus.innerText = "\u26a0\ufe0f CAP COMPROMISED (OVER LIMIT)";
+                ledgerStatus.className = "px-3 py-1 rounded text-xs font-mono font-bold uppercase tracking-wider bg-rose-500/20 text-rose-400 border border-rose-500/30";
+                document.getElementById('cap-space').className = "text-lg sm:text-xl font-display font-extrabold text-rose-400";
             } else {
-                statusEl.className = 'px-3 py-1 rounded text-xs font-mono font-bold uppercase tracking-wider bg-rose-500/15 text-rose-400 border border-rose-500/25';
-                statusEl.innerText = '⚠ OVER CAP';
+                ledgerStatus.innerText = "\u2705 LEDGER IN COMPLIANCE";
+                ledgerStatus.className = "px-3 py-1 rounded text-xs font-mono font-bold uppercase tracking-wider bg-emerald-500/20 text-emerald-400 border border-emerald-500/30";
+                document.getElementById('cap-space').className = "text-lg sm:text-xl font-display font-extrabold text-emerald-400";
             }
         }
 
-        // Tactical Layout System
-        function setTacticalLayout(layout) {
-            const field = document.getElementById('tactical-field');
-            const title = document.getElementById('tactic-title');
-            const desc = document.getElementById('tactic-desc');
+        const tacticalPlays = {
+            pp1: {
+                title: "Power Play 1 \u2014 Grit & Dual-Timer Threat",
+                desc: "Hutson controls from the point with dual triggers in Slafkovsk\u00fd and Caufield, backed by Marchment's massive screen.",
+                badge: "OFFENSIVE TACTIC",
+                badgeClass: "bg-habs-red text-white border-habs-red",
+                notes: "Hutson distributes cleanly from high point. Suzuki manages the left wall cycle. Penalty kill structures cannot compromise either circle due to Slafkovsk\u00fd's thunderous raw release on the right or Caufield's historic top-corner trigger on the left.",
+                players: [
+                    { name: "Marchment", num: "27", top: "78%", left: "50%", role: "Net-Front Screen" },
+                    { name: "Suzuki", num: "14", top: "45%", left: "15%", role: "Cycle Anchor" },
+                    { name: "Hutson", num: "48", top: "25%", left: "45%", role: "Point Quarterback" },
+                    { name: "Caufield", num: "13", top: "55%", left: "25%", role: "Left Circle Trigger" },
+                    { name: "Slafkovsk\u00fd", num: "20", top: "55%", left: "75%", role: "Right Circle One-Timer" }
+                ]
+            },
+            pp2: {
+                title: "Power Play 2 \u2014 Dynamic Movement",
+                desc: "Dobson coordinates distributions to create slots openings for Trocheck and cross-seams for Demidov.",
+                badge: "OFFENSIVE TACTIC",
+                badgeClass: "bg-habs-red text-white border-habs-red",
+                notes: "Dobson manages standard distribution routes cleanly from the high right side. Demidov leverages insane ankle-breaking puck controls to force defensive collapses, immediately exposing Trocheck's quick hands inside the slot.",
+                players: [
+                    { name: "Bolduc", num: "76", top: "78%", left: "50%", role: "Crash & Deflect" },
+                    { name: "Demidov", num: "93", top: "45%", left: "80%", role: "Deceptive Vision" },
+                    { name: "Newhook", num: "15", top: "45%", left: "20%", role: "Middle Burst" },
+                    { name: "Trocheck", num: "16", top: "60%", left: "50%", role: "Slot Tips" },
+                    { name: "Dobson", num: "53", top: "25%", left: "65%", role: "Point Coordinator" }
+                ]
+            },
+            pk1: {
+                title: "Penalty Kill 1 \u2014 Diamond Lock",
+                desc: "Danault blocks standard cross-crease options while Guhle clears physical net presence cleanly.",
+                badge: "DEFENSIVE SEQUENCE",
+                badgeClass: "bg-emerald-500/20 text-emerald-400 border-emerald-500/30",
+                notes: "Danault wins primary faceoff challenges to secure easy 200-foot releases. Anderson leverages explosive straight line skating patterns to challenge high points, as Guhle/Whitecloud secure lower crease zones.",
+                players: [
+                    { name: "Danault", num: "24", top: "48%", left: "50%", role: "High Aggressive Lock" },
+                    { name: "Anderson", num: "17", top: "40%", left: "40%", role: "Point Pressure" },
+                    { name: "Guhle", num: "21", top: "70%", left: "35%", role: "Crease Defense" },
+                    { name: "Whitecloud", num: "2", top: "70%", left: "65%", role: "Shot Blocking Anchor" }
+                ]
+            },
+            pk2: {
+                title: "Penalty Kill 2 \u2014 Hunting Forecheck",
+                desc: "Trocheck applies rapid pressure to point controllers to disrupt setups early.",
+                badge: "DEFENSIVE SEQUENCE",
+                badgeClass: "bg-emerald-500/20 text-emerald-400 border-emerald-500/30",
+                notes: "Trocheck actively triggers rapid trap movements on loose boards cycles. Newhook acts as secondary speed defense. Mike Matheson locks down cross ice lanes, backed up by Alexandre Carrier's highly reliable positional discipline.",
+                players: [
+                    { name: "Trocheck", num: "16", top: "48%", left: "60%", role: "Lead Disruptor" },
+                    { name: "Newhook", num: "15", top: "45%", left: "30%", role: "Secondary Pressure" },
+                    { name: "Matheson", num: "8", top: "70%", left: "35%", role: "Transition Intercept" },
+                    { name: "Carrier", num: "45", top: "70%", left: "65%", role: "Positional Seal" }
+                ]
+            }
+        };
+
+        function setTacticalLayout(layoutKey) {
+            const layout = tacticalPlays[layoutKey];
+            document.getElementById('tactic-title').innerText = layout.title;
+            document.getElementById('tactic-desc').innerText = layout.desc;
+            document.getElementById('tactic-notes').innerText = layout.notes;
             const badge = document.getElementById('tactic-badge');
-            const notes = document.getElementById('tactic-notes');
-            
-            // Update button states
+            badge.innerText = layout.badge;
+            badge.className = 'text-xs px-3 py-1 rounded border font-bold self-start sm:self-center ' + layout.badgeClass;
             document.querySelectorAll('.tactic-btn').forEach(btn => {
-                btn.className = 'tactic-btn w-full text-left p-4 rounded-xl border border-habs-border bg-habs-darkCard hover:bg-habs-blue/20 transition-all flex items-center justify-between group';
+                btn.className = "tactic-btn w-full text-left p-4 rounded-xl border border-habs-border bg-habs-darkCard hover:bg-habs-blue/20 transition-all flex items-center justify-between group";
             });
-            
-            const playerDot = (name, x, y, color = '#A6192E') => `
-                <div class="absolute flex flex-col items-center" style="left:${x}%;top:${y}%;transform:translate(-50%,-50%)">
-                    <div class="w-8 h-8 rounded-full flex items-center justify-center text-[9px] font-bold text-white border-2 shadow-lg" style="background:${color};border-color:rgba(255,255,255,0.3)">${name.split(' ').map(n=>n[0]).join('')}</div>
-                    <span class="text-[8px] text-slate-300 mt-0.5 font-mono whitespace-nowrap">${name.split(' ').pop()}</span>
-                </div>`;
-            
-            switch(layout) {
-                case 'pp1':
-                    document.getElementById('btn-pp1').className = 'tactic-btn w-full text-left p-4 rounded-xl border border-habs-border bg-habs-blue/30 hover:bg-habs-blue/50 transition-all flex items-center justify-between group';
-                    title.innerText = 'Power Play 1 — Grit & Dual-Timer Threat';
-                    desc.innerText = 'Hutson controls from the point with dual triggers in Slafkovský and Caufield, backed by Marchment\'s massive screen.';
-                    badge.className = 'bg-habs-red/20 text-white text-xs px-3 py-1 rounded border border-habs-red/30 font-bold self-start sm:self-center bg-habs-red';
-                    badge.innerText = 'OFFENSIVE TACTIC';
-                    notes.innerText = 'Hutson distributes cleanly. Suzuki manages the left wall. Defenders can\'t collapse cleanly without exposing Caufield\'s world-class rapid trigger on the left or Slafkovský\'s booming one-timer from the right circle.';
-                    field.innerHTML = 
-                        playerDot('Lane Hutson', 50, 15, '#19388A') +
-                        playerDot('Nick Suzuki', 28, 42, '#A6192E') +
-                        playerDot('Cole Caufield', 15, 62, '#A6192E') +
-                        playerDot('Juraj Slafkovský', 85, 62, '#A6192E') +
-                        playerDot('Mason Marchment', 50, 82, '#A6192E');
-                    break;
-                case 'pp2':
-                    document.getElementById('btn-pp2').className = 'tactic-btn w-full text-left p-4 rounded-xl border border-habs-border bg-habs-blue/30 hover:bg-habs-blue/50 transition-all flex items-center justify-between group';
-                    title.innerText = 'Power Play 2 — Skill & Depth Distribution';
-                    desc.innerText = 'Dobson quarterbacks with Demidov\'s craft and Newhook\'s speed generating high-danger chances from the half-wall.';
-                    badge.className = 'bg-habs-blue text-slate-300 text-xs px-3 py-1 rounded border border-habs-border font-bold self-start sm:self-center';
-                    badge.innerText = 'OFFENSIVE TACTIC';
-                    notes.innerText = 'Dobson\'s elite right-handed shot from the point forces PK units to respect the blueline. Demidov creates chaos below the goal line while Newhook provides the quick-release option.';
-                    field.innerHTML = 
-                        playerDot('Noah Dobson', 50, 15, '#19388A') +
-                        playerDot('Alex Newhook', 30, 40, '#A6192E') +
-                        playerDot('Ivan Demidov', 75, 55, '#A6192E') +
-                        playerDot('Zachary Bolduc', 20, 68, '#A6192E') +
-                        playerDot('Juraj Slafkovský', 50, 85, '#A6192E');
-                    break;
-                case 'pk1':
-                    document.getElementById('btn-pk1').className = 'tactic-btn w-full text-left p-4 rounded-xl border border-habs-border bg-habs-blue/30 hover:bg-habs-blue/50 transition-all flex items-center justify-between group';
-                    title.innerText = 'Penalty Kill 1 — Danault/Anderson Lockdown';
-                    desc.innerText = 'Aggressive diamond formation with Danault reading the play and Anderson pressuring the point.';
-                    badge.className = 'bg-emerald-500/20 text-emerald-400 text-xs px-3 py-1 rounded border border-emerald-500/30 font-bold self-start sm:self-center';
-                    badge.innerText = 'DEFENSIVE TACTIC';
-                    notes.innerText = 'Danault\'s elite defensive IQ anchors the diamond. Anderson\'s speed pressures the blue line. Carrier and Guhle collapse to protect the slot and clear rebounds.';
-                    field.innerHTML = 
-                        playerDot('P. Danault', 50, 30, '#0D9488') +
-                        playerDot('J. Anderson', 50, 60, '#0D9488') +
-                        playerDot('A. Carrier', 20, 52, '#0D9488') +
-                        playerDot('K. Guhle', 80, 52, '#0D9488');
-                    break;
-                case 'pk2':
-                    document.getElementById('btn-pk2').className = 'tactic-btn w-full text-left p-4 rounded-xl border border-habs-border bg-habs-blue/30 hover:bg-habs-blue/50 transition-all flex items-center justify-between group';
-                    title.innerText = 'Penalty Kill 2 — Trocheck Aggression';
-                    desc.innerText = 'High-pressure box with Trocheck disrupting entries and Matheson using his reach in passing lanes.';
-                    badge.className = 'bg-emerald-500/20 text-emerald-400 text-xs px-3 py-1 rounded border border-emerald-500/30 font-bold self-start sm:self-center';
-                    badge.innerText = 'DEFENSIVE TACTIC';
-                    notes.innerText = 'Trocheck\'s 58% faceoff win rate gives us immediate possession control. Matheson\'s skating allows aggressive gap control. Whitecloud clears the net front.';
-                    field.innerHTML = 
-                        playerDot('V. Trocheck', 50, 25, '#0D9488') +
-                        playerDot('F. Xhekaj', 50, 55, '#0D9488') +
-                        playerDot('M. Matheson', 22, 45, '#0D9488') +
-                        playerDot('Z.Whitecloud', 78, 45, '#0D9488');
-                    break;
-            }
+            document.getElementById('btn-' + layoutKey).className = "tactic-btn w-full text-left p-4 rounded-xl border border-habs-red bg-habs-blue/30 hover:bg-habs-blue/40 transition-all flex items-center justify-between group";
+            const field = document.getElementById('tactical-field');
+            field.innerHTML = '';
+            layout.players.forEach(p => {
+                const pDot = document.createElement('div');
+                pDot.className = "absolute -translate-x-1/2 -translate-y-1/2 group cursor-pointer flex flex-col items-center";
+                pDot.style.top = p.top;
+                pDot.style.left = p.left;
+                pDot.innerHTML = '<div class="w-10 h-10 rounded-full bg-habs-red border-2 border-white flex items-center justify-center text-white font-bold text-xs shadow-lg transform active:scale-95 transition-all relative">' + p.num + '<span class="absolute -top-1 -right-1 w-3 h-3 bg-habs-blue rounded-full border border-white text-[7px] flex items-center justify-center">' + p.name[0] + '</span></div><div class="mt-1 bg-habs-darkCard text-[9px] px-2 py-0.5 rounded border border-habs-border text-white whitespace-nowrap opacity-90 group-hover:opacity-100 transition shadow"><strong>' + p.name + '</strong>: ' + p.role + '</div>';
+                field.appendChild(pDot);
+            });
         }
 
-        // Laval Filter System
-        function filterLaval(filter) {
-            const buttons = {
-                'all': document.getElementById('laval-filter-all'),
-                'forwards': document.getElementById('laval-filter-forwards'),
-                'defense': document.getElementById('laval-filter-defense')
-            };
-            
-            Object.keys(buttons).forEach(key => {
-                buttons[key].className = 'px-3 py-1.5 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition-all';
+        function renderRoster() {
+            const forwardsContainer = document.getElementById('forward-lines-container');
+            forwardsContainer.innerHTML = '';
+            roster.forwards.forEach(line => {
+                const lineDiv = document.createElement('div');
+                lineDiv.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-4 sm:p-6 space-y-4 shadow-md';
+                let playerSlots = '';
+                line.players.forEach(p => {
+                    let nameDisplay = p.name;
+                    let idRef = p.id;
+                    if (p.name === "Drew O'Connor" && !activeGallagherClear) {
+                        nameDisplay = "Brendan Gallagher";
+                        idRef = '8475178';
+                    }
+                    playerSlots += '<div onclick="openPlayerModal(\'' + idRef + '\')" class="bg-habs-dark border border-habs-border hover:border-habs-red rounded-xl p-3 flex items-center justify-between gap-4 transition-all duration-300 transform hover:-translate-y-0.5 shadow-md cursor-pointer group"><div class="flex items-center gap-3"><div class="w-14 h-14 rounded-lg bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">' + getPlayerImageHTML(idRef) + '<span class="absolute bottom-1 right-1 bg-habs-blue text-[9px] text-white font-mono px-1 rounded border border-habs-border">#' + p.num + '</span></div><div class="space-y-0.5"><div class="font-bold text-white text-sm sm:text-base leading-tight flex items-center gap-2 group-hover:text-habs-red transition-colors">' + nameDisplay + '<span class="text-[10px] bg-habs-border text-slate-300 px-1.5 py-0.2 rounded font-mono group-hover:bg-habs-red group-hover:text-white transition">+</span></div><div class="text-[10px] text-slate-400 font-medium">' + p.pos + ' \u2022 ' + p.role + '</div></div></div><div class="text-right"><div class="text-xs font-semibold text-emerald-400 font-mono">' + p.stats + '</div><div class="text-[9px] text-slate-500 uppercase tracking-widest font-mono">Projected</div></div></div>';
+                });
+                lineDiv.innerHTML = '<div class="flex justify-between items-center border-b border-habs-border pb-2"><span class="text-xs font-mono text-slate-400 uppercase tracking-widest font-bold">Line ' + line.line + '</span><span class="text-[10px] text-habs-red font-bold uppercase tracking-wider">Dynamic Threat</span></div><div class="space-y-3">' + playerSlots + '</div>';
+                forwardsContainer.appendChild(lineDiv);
             });
-            buttons[filter].className = 'px-3 py-1.5 text-xs font-semibold rounded-lg bg-habs-red text-white transition-all';
-            
+
+            const defenseContainer = document.getElementById('defense-pairs-container');
+            defenseContainer.innerHTML = '';
+            roster.defense.forEach(p => {
+                const pairDiv = document.createElement('div');
+                pairDiv.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-4 sm:p-5 space-y-4 flex flex-col justify-between shadow-md';
+                let players = '';
+                p.players.forEach(pDef => {
+                    players += '<div onclick="openPlayerModal(\'' + pDef.id + '\')" class="bg-habs-dark border border-habs-border hover:border-habs-accent rounded-xl p-3 flex items-center justify-between gap-3 transition-all cursor-pointer group"><div class="flex items-center gap-3"><div class="w-12 h-12 rounded-lg bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">' + getPlayerImageHTML(pDef.id) + '<span class="absolute bottom-0.5 right-0.5 bg-habs-blue text-[8px] text-white font-mono px-0.5 rounded border border-habs-border">#' + pDef.num + '</span></div><div class="space-y-0.5"><div class="font-bold text-white text-xs sm:text-sm flex items-center gap-1.5 group-hover:text-habs-accent transition-colors">' + pDef.name + '<span class="text-[9px] bg-habs-border text-slate-300 px-1 py-0.2 rounded font-mono group-hover:bg-habs-accent group-hover:text-white transition">+</span></div><div class="text-[9px] text-slate-400">' + pDef.pos + ' \u2022 ' + pDef.role + '</div></div></div><div class="text-right"><div class="text-[10px] font-semibold text-emerald-400 font-mono">' + pDef.stats + '</div></div></div>';
+                });
+                pairDiv.innerHTML = '<span class="text-[10px] font-mono text-slate-400 uppercase tracking-widest font-bold">Pairing ' + p.pair + '</span><div class="space-y-2">' + players + '</div>';
+                defenseContainer.appendChild(pairDiv);
+            });
+
+            const goaliesContainer = document.getElementById('goalies-container');
+            goaliesContainer.innerHTML = '';
+            roster.goalies.forEach(g => {
+                const gDiv = document.createElement('div');
+                gDiv.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-4 sm:p-6 flex items-center justify-between gap-4 hover:border-emerald-500/40 transition-all cursor-pointer group shadow-md';
+                let idRef = g.id;
+                let nameDisplay = g.name;
+                let statsDisplay = g.stats;
+                if (!activeRookieTandem) {
+                    nameDisplay = "Vet Starter Tandem";
+                    idRef = "vet_tandem";
+                    statsDisplay = "2.65 GAA / .911 SV%";
+                }
+                gDiv.onclick = function() { openPlayerModal(idRef); };
+                gDiv.innerHTML = '<div class="flex items-center gap-4"><div class="w-16 h-16 rounded-xl bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">' + getPlayerImageHTML(idRef) + '<span class="absolute bottom-1 right-1 bg-habs-blue text-[9px] text-white font-mono px-1 rounded border border-habs-border">#' + g.num + '</span></div><div><h4 class="font-display font-extrabold text-white text-base sm:text-lg flex items-center gap-2 group-hover:text-emerald-400 transition-colors">' + nameDisplay + '<span class="text-xs bg-habs-border text-slate-300 px-1.5 py-0.2 rounded font-mono group-hover:bg-emerald-400 group-hover:text-habs-dark transition">+</span></h4><p class="text-xs text-slate-400">' + g.role + '</p></div></div><div class="text-right"><span class="text-xs font-bold text-emerald-400 font-mono block">' + statsDisplay + '</span><span class="text-[9px] text-slate-500 uppercase tracking-widest block font-mono">Equal Split Tandem</span></div>';
+                goaliesContainer.appendChild(gDiv);
+            });
+
+            const reservesContainer = document.getElementById('reserves-container');
+            reservesContainer.innerHTML = '';
+            roster.reserves.forEach(r => {
+                const rDiv = document.createElement('div');
+                rDiv.onclick = function() { openPlayerModal(r.id); };
+                rDiv.className = 'bg-habs-dark hover:border-habs-red rounded-lg border border-habs-border p-4 flex items-center justify-between gap-3 cursor-pointer group transition-all duration-300 transform hover:-translate-y-0.5 shadow-md';
+                rDiv.innerHTML = '<div class="flex items-center gap-3"><div class="w-12 h-12 rounded-lg bg-habs-dark border border-habs-border overflow-hidden relative shrink-0 flex items-center justify-center">' + getPlayerImageHTML(r.id) + '<span class="absolute bottom-0.5 right-0.5 bg-habs-blue text-[8px] text-white font-mono px-0.5 rounded border border-habs-border">#' + r.num + '</span></div><div><div class="font-bold text-white text-sm flex items-center gap-1.5 group-hover:text-habs-red transition-colors">' + r.name + '<span class="text-[9px] bg-habs-border text-slate-300 px-1 py-0.2 rounded font-mono group-hover:bg-habs-red group-hover:text-white transition">+</span></div><div class="text-[10px] text-slate-400">' + r.pos + ' \u2022 ' + r.role + '</div></div></div><div class="text-right"><div class="text-[10px] font-semibold text-emerald-400 font-mono">' + r.stats + '</div></div>';
+                reservesContainer.appendChild(rDiv);
+            });
+        }
+
+        function renderLavalRoster(filter) {
+            filter = filter || 'all';
             const container = document.getElementById('laval-prospects-container');
-            const forwardPositions = ['LW', 'RW', 'C', 'C/LW'];
-            const defensePositions = ['LD', 'RD', 'D'];
-            
-            const filtered = roster.laval.filter(p => {
-                if (filter === 'all') return true;
-                if (filter === 'forwards') return forwardPositions.includes(p.pos);
-                if (filter === 'defense') return defensePositions.includes(p.pos);
-                return true;
-            });
-            
+            if (!container) return;
             container.innerHTML = '';
+            let filtered = roster.laval;
+            if (filter === 'forwards') {
+                filtered = roster.laval.filter(p => p.pos.includes('F') || p.pos.includes('W') || p.pos.includes('C'));
+            } else if (filter === 'defense') {
+                filtered = roster.laval.filter(p => p.pos.includes('D'));
+            }
             filtered.forEach(p => {
+                const playerMeta = playerDetails[p.id];
+                const shoots = playerMeta ? playerMeta.shoots : 'Right';
+                const age = playerMeta ? playerMeta.age : 21;
+                const status = playerMeta ? playerMeta.status : 'AHL';
                 const card = document.createElement('div');
                 card.onclick = function() { openPlayerModal(p.id); };
-                card.className = 'bg-habs-darkCard border border-habs-border rounded-2xl p-5 space-y-4 hover:border-habs-red transition-all duration-300 cursor-pointer group shadow-lg';
-                card.innerHTML = `
-                    <div class="flex items-center gap-3">
-                        <div class="w-14 h-14 rounded-xl bg-habs-dark border border-habs-border overflow-hidden relative shrink-0 flex items-center justify-center">
-                            ${getPlayerImageHTML(p.id)}
-                            <span class="absolute bottom-0.5 right-0.5 bg-habs-blue text-[8px] text-white font-mono px-0.5 rounded border border-habs-border">#${p.num}</span>
-                        </div>
-                        <div>
-                            <h4 class="font-display font-bold text-white text-sm group-hover:text-habs-red transition-colors flex items-center gap-1.5">
-                                ${p.name}
-                                <span class="text-[9px] bg-habs-border text-slate-300 px-1 py-0.2 rounded font-mono group-hover:bg-habs-red group-hover:text-white transition">+</span>
-                            </h4>
-                            <p class="text-[10px] text-slate-400">${p.pos} • ${p.role}</p>
-                        </div>
-                    </div>
-                    <div class="bg-habs-dark p-3 rounded-lg border border-habs-border flex justify-between items-center">
-                        <span class="text-[10px] text-slate-400 font-mono uppercase">Projected Stats</span>
-                        <span class="text-xs font-bold text-emerald-400 font-mono">${p.stats}</span>
-                    </div>
-                `;
+                card.className = 'bg-habs-darkCard border border-habs-border hover:border-habs-accent rounded-2xl p-5 flex flex-col justify-between space-y-4 cursor-pointer transition-all duration-300 transform hover:-translate-y-0.5 group shadow-lg';
+                card.innerHTML = '<div class="flex items-start justify-between gap-4"><div class="space-y-1"><span class="bg-habs-accent/20 text-blue-300 text-[10px] font-bold px-2 py-0.5 rounded font-mono tracking-wide uppercase">' + status + '</span><h3 class="text-base sm:text-lg font-display font-extrabold text-white group-hover:text-habs-accent transition-colors flex items-center gap-1.5">' + p.name + '<span class="text-xs bg-habs-dark text-slate-400 px-1 py-0.2 rounded font-mono group-hover:bg-habs-accent group-hover:text-white transition">+</span></h3><p class="text-xs text-slate-400">' + p.pos + ' \u2022 Shoots: ' + shoots + ' \u2022 Age: ' + age + '</p></div><div class="w-14 h-14 rounded-xl bg-habs-dark border border-habs-border overflow-hidden shrink-0 relative flex items-center justify-center">' + getPlayerImageHTML(p.id) + '<span class="absolute bottom-1 right-1 bg-habs-blue text-[8px] text-white font-mono px-1 rounded border border-habs-border">#' + p.num + '</span></div></div><p class="text-xs text-slate-300 leading-relaxed min-h-[40px]"><strong>Focus:</strong> ' + p.role + '. ' + (playerMeta ? playerMeta.analysis.split('.')[0] + '.' : '') + '</p><div class="bg-habs-dark p-3 rounded-lg text-xs flex justify-between items-center text-slate-400 border border-habs-border/40 font-mono"><span>Expected (26-27):</span><span class="text-emerald-400 font-semibold font-sans">' + p.stats + '</span></div>';
                 container.appendChild(card);
             });
         }
 
-        // Initialize everything on load
-        function init() {
-            updateCapDisplay();
-            renderRoster();
-            setTacticalLayout('pp1');
-            filterLaval('all');
+        function filterLaval(type) {
+            const buttons = ['all', 'forwards', 'defense'];
+            buttons.forEach(btn => {
+                const el = document.getElementById('laval-filter-' + btn);
+                if (el) {
+                    if (btn === type) {
+                        el.className = "px-3 py-1.5 text-xs font-semibold rounded-lg bg-habs-red text-white transition-all shadow-sm";
+                    } else {
+                        el.className = "px-3 py-1.5 text-xs font-semibold rounded-lg text-slate-400 hover:text-white transition-all";
+                    }
+                }
+            });
+            renderLavalRoster(type);
         }
 
-        // Run initialization
-        document.addEventListener('DOMContentLoaded', init);
+        window.onload = function() {
+            renderRoster();
+            recalculateCap();
+            setTacticalLayout('pp1');
+            renderLavalRoster('all');
+        }
     </script>
 </body>
 </html>
