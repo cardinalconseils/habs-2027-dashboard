@@ -784,7 +784,7 @@
                 stats2027: { g: '10', a: '35', pts: '45', pm: '+8' },
                 analysis: 'Maintains elite high-volume transition statistics. Matheson captains our rush patterns paired with Carrier\'s conservative defensive presence.'
             },
-            '8478465': {
+            '8478851': {
                 shoots: 'Right', age: 30, salary: 3750000, status: 'Acquired FA',
                 height: "5'11\"", weight: "174 lbs",
                 stats2026: { g: '5', a: '18', pts: '23', pm: '+12' },
@@ -833,21 +833,21 @@
                 stats2027: { g: '22-11-4', a: '0', pts: '2.31 GAA', pm: '.918 SV%' },
                 analysis: 'Massive physical athletic frame (6\'4"). Dobeš challenges shooters aggressively and controls crease traffic efficiently.'
             },
-            '8484263': {
+            '8482964': {
                 shoots: 'Left', age: 25, salary: 1300000, status: 'Active Reserve',
                 height: "6'4\"", weight: "240 lbs",
                 stats2026: { g: '4', a: '11', pts: '15', pm: '+2' },
                 stats2027: { g: '8', a: '14', pts: '22', pm: '+8' },
                 analysis: 'Our ultimate physical wildcard. Slides into the Line 4 forward ranks or drops back to secure Pair 3 D duties based on game matchups.'
             },
-            '8482531': {
+            '8482749': {
                 shoots: 'Left', age: 23, salary: 850000, status: 'Active Reserve',
                 height: "6'0\"", weight: "192 lbs",
                 stats2026: { g: '12', a: '18', pts: '30', pm: '+1' },
                 stats2027: { g: '18', a: '22', pts: '40', pm: '+8' },
                 analysis: 'Roster-ready winger. Dominates our developmental pipeline and stands ready to secure top-six deployment in the event of team injuries.'
             },
-            '8400075': {
+            '8480074': {
                 shoots: 'Left', age: 27, salary: 1500000, status: 'Active Reserve',
                 height: "6'1\"", weight: "201 lbs",
                 stats2026: { g: '10', a: '14', pts: '24', pm: '-3' },
@@ -1050,7 +1050,7 @@
             defense: [
                 { pair: 1, players: [
                     { name: 'Mike Matheson', pos: 'LD', num: '8', id: '8476875', stats: '10G / 35A', role: 'High Volume Transition' },
-                    { name: 'Alexandre Carrier', pos: 'RD', num: '45', id: '8478465', stats: '8G / 22A', role: 'Disciplined Positional PK' }
+                    { name: 'Alexandre Carrier', pos: 'RD', num: '45', id: '8478851', stats: '8G / 22A', role: 'Disciplined Positional PK' }
                 ]},
                 { pair: 2, players: [
                     { name: 'Lane Hutson', pos: 'LD', num: '48', id: '8483457', stats: '15G / 58A', role: 'Offensive Creative Genius' },
@@ -1066,9 +1066,9 @@
                 { name: 'Jakub Dobeš', num: '75', id: '8482487', stats: '2.31 GAA / .918 SV%', role: 'Massive Frame Aggressive Challenger' }
             ],
             reserves: [
-                { name: 'Arber Xhekaj', pos: 'LD/W', num: '72', id: '8484263', stats: '8G / 14A', role: 'Wildcard F/D Reserve' },
-                { name: 'Joshua Roy', pos: 'RW', num: '97', id: '8482531', stats: '18G / 22A', role: 'Elite AHL Ready Winger' },
-                { name: 'Alexandre Texier', pos: 'LW', num: '85', id: '8400075', stats: '12G / 18A', role: 'Versatile Depth Starter' }
+                { name: 'Arber Xhekaj', pos: 'LD/W', num: '72', id: '8482964', stats: '8G / 14A', role: 'Wildcard F/D Reserve' },
+                { name: 'Joshua Roy', pos: 'RW', num: '97', id: '8482749', stats: '18G / 22A', role: 'Elite AHL Ready Winger' },
+                { name: 'Alexandre Texier', pos: 'LW', num: '85', id: '8480074', stats: '12G / 18A', role: 'Versatile Depth Starter' }
             ],
             laval: [
                 { name: 'David Reinbacher', pos: 'RD', num: '64', id: '8484166', stats: '8G / 25A', role: 'Top-Pair Shutdown Blue-liner (3rd Year)' },
@@ -1626,7 +1626,7 @@
             // 2. DEFENSE
             addSectionHeader(tableBody, "DEFENSE", spentDefense);
             renderPlayerRow(tableBody, '8476875', "Mike Matheson", "LD", "Active Veteran Contract", 4875000);
-            renderPlayerRow(tableBody, '8478465', "Alexandre Carrier", "RD", "Acquired FA Signing", 3750000);
+            renderPlayerRow(tableBody, '8478851', "Alexandre Carrier", "RD", "Acquired FA Signing", 3750000);
             renderPlayerRow(tableBody, '8483457', "Lane Hutson", "LD", "Signed Core Long-Term", 8850000);
             renderPlayerRow(tableBody, '8480727', "Zach Whitecloud", "RD", "Acquired Stay-at-Home (Trade)", 2750000);
             renderPlayerRow(tableBody, '8482087', "Kaiden Guhle", "LD", "Signed Core Long-Term", 5550000);
@@ -1643,9 +1643,9 @@
 
             // 4. ACTIVE RESERVES
             addSectionHeader(tableBody, "ACTIVE RESERVES", spentReserves);
-            renderPlayerRow(tableBody, '8484263', "Arber Xhekaj", "LD/W", "Signed Bridge Contract", 1300000);
-            renderPlayerRow(tableBody, '8482531', "Joshua Roy", "RW", "ELC Roster Piece", 850000);
-            renderPlayerRow(tableBody, '8400075', "Alexandre Texier", "LW", "Signed Bridge Contract", 1500000);
+            renderPlayerRow(tableBody, '8482964', "Arber Xhekaj", "LD/W", "Signed Bridge Contract", 1300000);
+            renderPlayerRow(tableBody, '8482749', "Joshua Roy", "RW", "ELC Roster Piece", 850000);
+            renderPlayerRow(tableBody, '8480074', "Alexandre Texier", "LW", "Signed Bridge Contract", 1500000);
 
             // 5. OFFLOADED CONTRACTS
             addSectionHeader(tableBody, "OFFLOADED & INACTIVE CONTRACTS", 0);
